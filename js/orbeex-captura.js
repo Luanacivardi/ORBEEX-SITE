@@ -23,7 +23,7 @@
   'use strict';
 
   var CHAVE = '2025e857-c051-4472-9b60-1570e1ab978d';
-  var EMAIL = 'luana.civardi@orbeex.com.br';
+  var EMAIL = 'contato@orbeex.com.br';
   var GUIA = '/guia/nao-conformidades-iso-9001/';
 
   var MODOS = {
